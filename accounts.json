@@ -1,0 +1,62 @@
+{
+  "next_id": 8,
+  "accounts": [
+    {
+      "id": 1,
+      "type": "account",
+      "owner": "Nikita",
+      "balance": 10000,
+      "balance_usd": 125.0
+    },
+    {
+      "id": 2,
+      "type": "savings",
+      "owner": "Masha",
+      "balance": 24915,
+      "balance_usd": 311.44,
+      "goal": 0,
+      "progress": 0
+    },
+    {
+      "id": 3,
+      "type": "savings",
+      "owner": "Маша",
+      "balance": 55000,
+      "balance_usd": 687.5,
+      "goal": 0,
+      "progress": 0
+    },
+    {
+      "id": 4,
+      "type": "account",
+      "owner": "ООО ВИШ",
+      "balance": 888400,
+      "balance_usd": 11105.0
+    },
+    {
+      "id": 5,
+      "type": "savings",
+      "owner": "Олег",
+      "balance": 50000,
+      "balance_usd": 625.0,
+      "goal": 0,
+      "progress": 0
+    },
+    {
+      "id": 6,
+      "type": "savings",
+      "owner": "Олег",
+      "balance": 50000,
+      "balance_usd": 625.0,
+      "goal": 0,
+      "progress": 0
+    },
+    {
+      "id": 7,
+      "type": "account",
+      "owner": "Глеб",
+      "balance": 0,
+      "balance_usd": 0.0
+    }
+  ]
+}

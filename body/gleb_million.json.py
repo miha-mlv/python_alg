@@ -1,0 +1,1 @@
+{"type": "account", "owner": "Глеб", "balance": "миллион"}
