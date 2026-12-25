@@ -1,0 +1,1 @@
+{"type": "saving", "owner": "Глеб", "balance": 0, "goal": -1}

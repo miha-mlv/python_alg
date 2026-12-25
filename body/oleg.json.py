@@ -1,0 +1,1 @@
+{"id": 1, "type": "savings", "owner": "Олег", "balance": 50000, "goal": 10000000}
